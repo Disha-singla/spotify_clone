@@ -1,0 +1,14 @@
+# Development image: full devDependencies, hot reload via ts-node-dev.
+# Intended to be run with the source directory bind-mounted (see
+# docker-compose.yml's `backend` service override), so `COPY . .` here only
+# matters for a standalone `docker build` without compose.
+FROM node:20-alpine
+WORKDIR /app
+
+COPY package*.json ./
+RUN npm install
+
+COPY . .
+
+EXPOSE 4000
+CMD ["npm", "run", "dev"]

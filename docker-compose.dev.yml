@@ -1,0 +1,38 @@
+# Development overrides — hot reload for both apps via bind mounts.
+# Usage: docker compose -f docker-compose.yml -f docker-compose.dev.yml up --build
+#
+# This intentionally does NOT touch the `nginx` service: in dev you talk to
+# the Vite dev server and the API directly (matching the ports developers
+# already use with `npm run dev` outside Docker), rather than through the
+# production-style reverse proxy.
+services:
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile.dev
+    environment:
+      CLIENT_URL: http://localhost:5173
+      NODE_ENV: development
+    volumes:
+      - ./backend/src:/app/src
+      - ./backend/prisma:/app/prisma
+    healthcheck:
+      disable: true
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile.dev
+      args: {}
+    environment:
+      VITE_API_URL: http://localhost:4000/api
+    volumes:
+      - ./frontend/src:/app/src
+      - ./frontend/index.html:/app/index.html
+    ports:
+      - "5173:5173"
+    healthcheck:
+      disable: true
+
+  nginx:
+    profiles: ["proxy-disabled-in-dev"] # effectively disables this service in dev

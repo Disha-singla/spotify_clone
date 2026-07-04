@@ -1,0 +1,92 @@
+{
+  "songs": [
+    {
+      "id": 0,
+      "name": "Naal Nachna",
+      "desc": "Punjabi folk dance anthem",
+      "duration": "2:35",
+      "genre": "punjabi"
+    },
+    {
+      "id": 1,
+      "name": "8 Asle",
+      "desc": "Raw street rap energy",
+      "duration": "2:41",
+      "genre": "punjabi"
+    },
+    {
+      "id": 2,
+      "name": "Dil Dardeh",
+      "desc": "Emotional Punjabi ballad",
+      "duration": "2:32",
+      "genre": "punjabi"
+    },
+    {
+      "id": 3,
+      "name": "Sheesha",
+      "desc": "Melodic romantic Punjabi",
+      "duration": "2:50",
+      "genre": "romantic"
+    },
+    {
+      "id": 4,
+      "name": "White Brown Black",
+      "desc": "High-energy hip-hop fusion",
+      "duration": "3:10",
+      "genre": "punjabi"
+    },
+    {
+      "id": 5,
+      "name": "Sift",
+      "desc": "Chill meditative pop",
+      "duration": "2:45",
+      "genre": "pop"
+    },
+    {
+      "id": 6,
+      "name": "Leja",
+      "desc": "Romantic Bollywood melody",
+      "duration": "2:18",
+      "genre": "romantic"
+    },
+    {
+      "id": 7,
+      "name": "Wang",
+      "desc": "Party floor filler banger",
+      "duration": "2:35",
+      "genre": "party"
+    }
+  ],
+  "albums": [
+    {
+      "id": 0,
+      "name": "Top 50 Global",
+      "desc": "Your weekly update of the most played tracks"
+    },
+    {
+      "id": 1,
+      "name": "Top 50 India",
+      "desc": "Your weekly update of the most played tracks"
+    },
+    {
+      "id": 2,
+      "name": "Trending India",
+      "desc": "Your weekly update of the most played tracks"
+    },
+    {
+      "id": 3,
+      "name": "Trending Global",
+      "desc": "Your weekly update of the most played tracks"
+    },
+    {
+      "id": 4,
+      "name": "Mega Hits",
+      "desc": "Your weekly update of the most played tracks"
+    },
+    {
+      "id": 5,
+      "name": "Happy Favorites",
+      "desc": "Your weekly update of the most played tracks"
+    }
+  ]
+}

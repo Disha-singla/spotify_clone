@@ -1,0 +1,14 @@
+node_modules
+dist
+coverage
+.env
+.env.*
+!.env.example
+npm-debug.log*
+*.log
+.git
+.gitignore
+.DS_Store
+tests
+jest.config.js
+tsconfig.jest.json

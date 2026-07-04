@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+::-webkit-scrollbar {
+  display: none;
+}
+
+:root {
+  --color-bg-primary: #121212;
+  --color-bg-secondary: #242424;
+  --color-text-muted: #a7a7a7;
+}

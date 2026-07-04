@@ -1,0 +1,23 @@
+{
+  "name": "spotify-clone-repo",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Repo-root tooling only (git hooks). Application code lives in backend/ and frontend/, each with their own package.json.",
+  "scripts": {
+    "prepare": "husky"
+  },
+  "devDependencies": {
+    "husky": "^9.1.7",
+    "lint-staged": "^15.2.10",
+    "@commitlint/cli": "^19.5.0",
+    "@commitlint/config-conventional": "^19.5.0"
+  },
+  "lint-staged": {
+    "frontend/src/**/*.{js,jsx}": [
+      "bash -c 'cd frontend && npx eslint --fix \"$@\"' --"
+    ],
+    "backend/src/**/*.ts": [
+      "bash -c 'cd backend && npx tsc -p tsconfig.json --noEmit'"
+    ]
+  }
+}
